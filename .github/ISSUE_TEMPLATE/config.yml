@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Something is confusing
+    url: https://github.com/theyluvEnething/typeout/blob/main/docs/troubleshooting.md
+    about: Check the troubleshooting guide first — most reports are answered there.
+  - name: Security vulnerability
+    url: https://github.com/theyluvEnething/typeout/blob/main/SECURITY.md
+    about: Do not open a public issue. Email security@typeout.co instead.
+  - name: Billing or account question
+    url: https://typeout.co
+    about: Anything involving your account or payment details belongs off a public tracker.

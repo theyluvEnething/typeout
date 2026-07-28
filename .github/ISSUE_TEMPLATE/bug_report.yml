@@ -1,0 +1,82 @@
+name: Bug report
+description: Something in typeout does not work the way it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. The single most useful thing you can write
+        is **what you did, in order, before it went wrong**.
+
+  - type: input
+    id: version
+    attributes:
+      label: typeout version
+      description: Settings shows it, as `typeout - 1.3.1`.
+      placeholder: "1.3.1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple silicon)
+        - macOS (Intel)
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered, in the order you did them. Include timing if it matters.
+      placeholder: |
+        1. Focus a text field in ...
+        2. Hold the hotkey and say "..."
+        3. Release
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+    validations:
+      required: true
+
+  - type: input
+    id: target
+    attributes:
+      label: Which application were you dictating into?
+      description: Some targets behave differently — terminals and elevated windows especially.
+      placeholder: "Chrome, Slack, Windows Terminal ..."
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log output
+      description: |
+        Windows `%APPDATA%\typeout\logs\main.log` · macOS `~/Library/Logs/typeout/main.log`
+        Read it before pasting and redact anything you would not want public.
+      render: shell
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I am on the latest version, or have said above why I am not
+          required: true
+        - label: Only one copy of typeout was running
+          required: true
