@@ -9,6 +9,60 @@ with its own settings directory and would be actively confusing to download from
 a repository called typeout. Version 1.3.0 is the rename, and 1.3.0 is the
 oldest build available here.
 
+## 1.4.1 — 2026-07-28
+
+**Official Release**
+
+**This is the official first release of typeout.**
+
+Everything before this was real software, but it was software with the seams
+showing. This is the first build that behaves like a finished product from the
+moment you download it to the moment you uninstall it.
+
+#### It is a real Windows application now
+
+- **The taskbar shows typeout.** The application now claims its own Windows
+  identity, so the running window, the pinned shortcut and any notification all
+  belong to the same app rather than to the framework it happens to be built on.
+- **Right-click → Properties tells the truth.** The publisher read *GitHub, Inc.*
+  in every previous build — an inherited default nobody had replaced. It reads
+  **Enething** now, alongside the correct product name, version, copyright and
+  trademark.
+- **The icon is sharp at every size.** The icon set previously skipped 20, 40 and
+  96 pixels, which are exactly the sizes Windows asks for at 125%, 150% and 200%
+  display scaling — so Explorer downscaled a larger one and the result was soft
+  on a high-DPI screen. All ten sizes are now drawn from the master artwork.
+- **The installer and Add or Remove Programs entry** carry a proper display
+  name, publisher, and start-menu and desktop shortcuts.
+
+#### Smaller and cleaner
+
+The application bundle shipped the entire brand kit — banners, wordmarks, every
+logo variant — none of which the app reads at runtime; the interface compiles its
+own copies into the interface bundle. Only the six icon files that are actually
+loaded now ship.
+
+#### Everything from 1.4.0
+
+If you are coming from 1.3.x, this release also contains the update system
+introduced in 1.4.0: updates download quietly in the background and are applied
+the next time you quit, with no dialog and no forced restart. typeout only
+interrupts you when it genuinely cannot update itself — and then it offers to
+fix it rather than just complaining.
+
+Settings also gained a *Check for updates* control beside the version, and Groq
+now defaults to the faster Whisper Large V3 Turbo model.
+
+#### Known limitations, stated plainly
+
+- **Windows only for now.** The macOS build is configured — signing, hardened
+  runtime, notarisation — but not yet published.
+- **The installer is not code-signed**, so Windows SmartScreen will warn on first
+  run. Choose *More info* → *Run anyway*. A signing certificate is the fix and it
+  is coming.
+
+---
+
 ## 1.4.0 — 2026-07-28
 
 **updates that never interrupt you**
