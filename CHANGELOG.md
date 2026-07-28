@@ -9,6 +9,76 @@ with its own settings directory and would be actively confusing to download from
 a repository called typeout. Version 1.3.0 is the rename, and 1.3.0 is the
 oldest build available here.
 
+## 1.4.0 — 2026-07-28
+
+**updates that never interrupt you**
+
+typeout now updates itself without ever interrupting you.
+
+#### Install this one by hand
+
+**Read this if you already run typeout.** Releases have moved to this
+repository, and the address the old build checks no longer exists. Version 1.3.1
+cannot reach the new one, so it will never offer you 1.4.0.
+
+Download the installer below and run it once. Your profiles, transcripts,
+settings and login all carry over — it installs over the top. This is the last
+update you will ever have to install manually.
+
+#### Updates that stay out of the way
+
+Before, typeout stopped you the moment it found a version: a dialog asking
+permission, and then the app quit on the spot the instant the download finished.
+If you were mid-dictation, that dictation was gone.
+
+Now:
+
+- The update downloads **quietly in the background**.
+- It is applied **the next time you quit typeout**, on your schedule.
+- Nothing restarts underneath you, and no dialog appears.
+- Only the parts that changed are downloaded, so a typical update is a few
+  megabytes rather than the whole installer.
+
+typeout also actually keeps checking now. It used to look exactly once, at
+launch — which does nothing for an app that sits in the tray for weeks. It now
+checks shortly after launch and every few hours.
+
+#### It only speaks up when it genuinely cannot proceed
+
+**If typeout was installed somewhere that needs administrator rights**, silent
+updates cannot write there. typeout now detects this *before* downloading 90MB
+that cannot be installed, and offers to run the installer instead — which asks
+for permission and then updates normally.
+
+**If a network check fails**, nothing happens at all. It is retried later.
+typeout will not nag you about wifi it cannot reach.
+
+Settings → Account now shows what the updater is doing, and a switch to turn
+automatic updates off entirely.
+
+#### Fixed
+
+- **The manual "Check for updates" button could silently do nothing.** Two parts
+  of the app listened for the same one-shot event, so whichever registered first
+  consumed it and the other never fired. There is now a single state machine
+  both read from.
+- Failed updates were invisible. They were logged to a console nobody sees and
+  never surfaced.
+
+#### Groundwork for macOS
+
+This release contains the build configuration macOS needs — signing, hardened
+runtime, entitlements, notarisation, and the archive format the updater actually
+requires. A Mac build is not published yet; the configuration landing first is
+what makes it possible.
+
+#### Everything else
+
+No changes to dictation, transcription, profiles or insights in this release.
+Upgrading from any 1.3.x is safe and in place.
+
+---
+
 ## 1.3.1 — 2026-07-28
 
 **the real logo, and a lot of fixes**
