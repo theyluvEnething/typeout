@@ -50,22 +50,22 @@ what happens when an automatic update cannot be applied.
 
 ## Pricing
 
-> Prices below are provisional and may change before general availability.
-
-| | Free | Pro | Team |
+| | Free | Pro | Enterprise |
 |---|---|---|---|
-| **Price** | €0 | €9 / month | €7 / user / month |
-| Dictation | 30 min / month | Unlimited | Unlimited |
-| Post-processing profiles | 1 | Unlimited | Unlimited |
-| Languages | All | All | All |
+| **Price** | €0 | €11.99 / month, €119.99 / year, or €349.99 once for life | Custom |
+| Words | 2,000 per week | Unlimited | Unlimited |
+| Built-in profiles | 4 | 4 | 4 |
+| Custom profiles and instructions | — | Yes | Yes |
+| Dictation languages | 8 + auto-detect | 8 + auto-detect | 8 + auto-detect |
 | Speaking insights | Last 7 days | Full history | Full history |
-| Custom vocabulary | — | Yes | Yes |
-| Plugins & MCP servers | — | Yes | Yes |
-| Shared team profiles | — | — | Yes |
-| Priority support | — | — | Yes |
+| Support | Email | Priority | Dedicated |
+| Signed Data Processing Addendum | — | — | Yes |
 
-Billing is annual or monthly; annual is two months cheaper. Current builds run a
-Pro trial with no card required.
+The first 14 days after you install are the whole product, with no account and
+no card. After that Free carries on, still with no card. Yearly costs ten months
+of the monthly price. Paddle shows the final total, including any local tax,
+before you pay, and every paid plan has a 30-day refund. Current prices are on
+[typeout.co/pricing](https://typeout.co/pricing).
 
 ## How it works
 
