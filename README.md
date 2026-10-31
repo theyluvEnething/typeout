@@ -12,7 +12,7 @@
 [![Latest release](https://img.shields.io/github/v/release/theyluvEnething/typeout?label=latest&color=2A3138)](https://github.com/theyluvEnething/typeout/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/theyluvEnething/typeout/total?color=2A3138)](https://github.com/theyluvEnething/typeout/releases)
 [![Windows](https://img.shields.io/badge/Windows-10%2B-2A3138)](https://github.com/theyluvEnething/typeout/releases/latest)
-[![macOS](https://img.shields.io/badge/macOS-12%2B-2A3138)](https://github.com/theyluvEnething/typeout/releases/latest)
+[![macOS](https://img.shields.io/badge/macOS-13%2B-2A3138)](https://github.com/theyluvEnething/typeout/releases/latest)
 
 </div>
 
@@ -31,7 +31,7 @@ not public.
 | Platform | Download | Notes |
 |---|---|---|
 | Windows 10/11 (x64) | [`typeout-installer.exe`](https://github.com/theyluvEnething/typeout/releases/latest) | Installs per-user, no administrator rights needed |
-| macOS 12+ (Apple silicon & Intel) | [`typeout.dmg`](https://github.com/theyluvEnething/typeout/releases/latest) | Signed and notarised |
+| macOS 13+ (Apple silicon & Intel) | [`typeout.dmg`](https://github.com/theyluvEnething/typeout/releases/latest) | Signed and notarised |
 
 Updates install themselves in the background and apply the next time you quit.
 Nothing interrupts you mid-sentence. See [docs/updates.md](docs/updates.md) for
